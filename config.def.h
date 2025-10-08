@@ -5,16 +5,21 @@
  *
  * font: see http://freedesktop.org/software/fontconfig/fontconfig-user.html
  */
-static char *font = "Hack:pixelsize=12:antialias=true:autohint=true";
-/*static char *font = "FiraSans-Regular:pixelsize=12:antialias=true:autohint=true";*/
-/*static char *font = "Liberation Mono:pixelsize=12:antialias=true:autohint=true";*/
+//static char *font = "FiraCode Nerd Font Mono:style=Regular:pixelsize=16:antialias=true:autohint=true";
+static char *font = "FiraCode Nerd Font:style=Regular:size=16:antialias=true:autohint=true";
+
 #if FONT2_PATCH
 /* Spare fonts */
+//static char *font2[] = {
+//	"Fira Code:pixelsize=16:antialias=true:autohint=true",
+//	"JetBrainsMonoNL-Regular:pixelsize=12:antialias=true:autohint=true",
+///*	"Inconsolata for Powerline:pixelsize=12:antialias=true:autohint=true", */
+///*	"Hack Nerd Font Mono:pixelsize=11:antialias=true:autohint=true", */
+//};
+//
 static char *font2[] = {
-	"Fira Code:pixelsize=12:antialias=true:autohint=true",
-	"JetBrainsMonoNL-Regular:pixelsize=12:antialias=true:autohint=true",
-/*	"Inconsolata for Powerline:pixelsize=12:antialias=true:autohint=true", */
-/*	"Hack Nerd Font Mono:pixelsize=11:antialias=true:autohint=true", */
+    "Symbols Nerd Font:style=Regular:size=16",
+    "Noto Color Emoji:style=Regular:size=16"
 };
 #endif // FONT2_PATCH
 
@@ -145,7 +150,7 @@ unsigned int tabspaces = 8;
 
 #if ALPHA_PATCH
 /* bg opacity */
-float alpha = 0.9;
+float alpha = 1.0;
 #if ALPHA_GRADIENT_PATCH
 float grad_alpha = 0.54; //alpha value that'll change
 float stat_alpha = 0.46; //constant alpha value that'll get added to grad_alpha
